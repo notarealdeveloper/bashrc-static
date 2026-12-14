@@ -41,3 +41,7 @@ install develop: bashrc
 		exit 1; \
 	fi; \
 	mv -f "$$stage/new" "$$rc"
+
+
+.PHONY: db
+db: ; @cat -- EDITING.md
